@@ -31,6 +31,9 @@ def respond_to_command(command):
     elif "time" in command:
         now = datetime.now().strftime("%H:%M")
         speak(f"The time is {now}")
+    elif "date" in command: 
+        now = datetime.today()
+        speak(f"The date is {now}")
     elif "exit" in command or "stop" in command:
         speak("Goodbye!")
         return False
